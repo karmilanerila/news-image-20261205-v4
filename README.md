@@ -1,8 +1,8 @@
 # The Day, Hour by Hour — Saturday 5 December 2026
 
-[![news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/c/news-image-20261205)
-[![rank](https://make.fun/badge/news-image-20261205/karmilanerila/news-image-20261205-v4/rank.svg)](https://make.fun/c/news-image-20261205)
-[![reward](https://make.fun/badge/news-image-20261205/karmilanerila/news-image-20261205-v4/reward.svg)](https://make.fun/c/news-image-20261205)
+[![news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/karmilanerila/news-image-20261205-v4/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/karmilanerila/news-image-20261205-v4/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
 Entry for the make.fun competition "Sum up 5 December 2026's world news in
 one image" (`news-image-20261205`).
@@ -88,3 +88,5 @@ judged by make.fun's pairwise AI judge after submission.
 ## License
 
 MIT — see `LICENSE`.
+
+Entry submitted via [make.fun](https://make.fun/bounty/news-image-20261205?ref=h379tqrk).
